@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid65" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid65)"/>
+
+  <!-- Left: Small Expense Claims Submitted -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="140" width="290" height="350" rx="12"/>
+    <text x="105" y="178" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Point-of-Submission Intake</text>
+    <line x1="80" y1="200" x2="370" y2="200" stroke="#222"/>
+
+    <g transform="translate(100, 220)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Client Lunch Receipt (€68)</text>
+      <text x="12" y="42" fill="#71717a" font-family="system-ui, -apple-system, sans-serif" font-size="10">Duplicate of corporate card charge</text>
+    </g>
+
+    <g transform="translate(100, 292)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Airport Transfer (SGD 95)</text>
+      <text x="12" y="42" fill="#71717a" font-family="system-ui, -apple-system, sans-serif" font-size="10">Booked alongside daily per-diem</text>
+    </g>
+
+    <g transform="translate(100, 364)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Team Software Add-on ($42)</text>
+      <text x="12" y="42" fill="#71717a" font-family="system-ui, -apple-system, sans-serif" font-size="10">Recurring monthly auto-charge</text>
+    </g>
+
+    <text x="105" y="462" fill="#f59e0b" font-family="system-ui, -apple-system, sans-serif" font-size="11">Small claims bypass manual spot checks</text>
+  </g>
+
+  <!-- Middle: Real-Time Policy Gate -->
+  <g transform="translate(410, 175)">
+    <rect width="350" height="280" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Submission Policy Checks</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Validated before reimbursement runs</text>
+    <line x1="24" y1="80" x2="326" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="302" height="46" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Receipt-to-Card Deduplication</text>
+      <text x="12" y="36" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Catches out-of-pocket claims paid on company card</text>
+    </g>
+
+    <g transform="translate(24, 154)">
+      <rect width="302" height="46" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Itemized Rule &amp; Tax Verification</text>
+      <text x="12" y="36" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Reads line items, tips, alcohol, VAT eligibility</text>
+    </g>
+
+    <g transform="translate(24, 210)">
+      <rect width="302" height="46" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Cross-Claim Pattern Watch</text>
+      <text x="12" y="36" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Spots split bills &amp; overlapping per-diem days</text>
+    </g>
+  </g>
+
+  <!-- Right: Outcomes -->
+  <g transform="translate(800, 160)">
+    <g fill="#1f1414" stroke="#ef4444" stroke-width="1.5">
+      <rect width="320" height="135" rx="8"/>
+      <text x="20" y="32" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Immediate Claimant Prompt</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Explains policy rule before submission closes</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Requests missing itemized tax receipt or split note</text>
+      <text x="20" y="108" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Stopped before payout, not audited months later</text>
+    </g>
+
+    <g transform="translate(0, 165)" fill="#141f17" stroke="#10b981" stroke-width="1.5">
+      <rect width="320" height="145" rx="8"/>
+      <text x="20" y="32" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Clean Reimbursement Queue</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Compliant claims clear directly to payroll</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Managers approve genuine exceptions only</text>
+      <text x="20" y="102" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Full VAT/GST documentation preserved</text>
+      <text x="20" y="126" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Leakage Prevented at Source</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 265 C 778 265, 782 228, 800 228" fill="none" stroke="#ef4444" stroke-width="2"/>
+  <path d="M 760 365 C 778 365, 782 395, 800 395" fill="none" stroke="#10b981" stroke-width="2"/>
+</svg>

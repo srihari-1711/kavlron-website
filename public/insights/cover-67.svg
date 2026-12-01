@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid67" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid67)"/>
+
+  <!-- Left: Return Request Intake -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="150" width="280" height="330" rx="12"/>
+    <text x="105" y="188" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">High-Volume Return Intake</text>
+    <line x1="80" y1="210" x2="360" y2="210" stroke="#222"/>
+
+    <g transform="translate(100, 230)">
+      <rect width="240" height="62" rx="6" fill="#1b1b22"/>
+      <text x="12" y="23" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Order &amp; Return Eligibility</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Order window, condition, SKU category</text>
+    </g>
+
+    <g transform="translate(100, 308)">
+      <rect width="240" height="62" rx="6" fill="#1b1b22"/>
+      <text x="12" y="23" fill="#f59e0b" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Hidden Handling Drag</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Manual tickets, double freight, slow inspection</text>
+    </g>
+
+    <g transform="translate(100, 386)">
+      <rect width="240" height="68" rx="6" fill="#241818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Compounded Margin Loss</text>
+      <text x="12" y="42" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">Admin + carrier cost exceeds item margin</text>
+    </g>
+  </g>
+
+  <!-- Middle: Structured Return Routing -->
+  <g transform="translate(400, 165)">
+    <rect width="360" height="300" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Consistent Return Routing</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Standardized triage before shipping labels issue</text>
+    <line x1="24" y1="80" x2="336" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Policy &amp; Warranty Verification</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Validates purchase date, terms, and return reason</text>
+    </g>
+
+    <g transform="translate(24, 162)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Disposition Decision Logic</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Routes to restock, exchange, or credit-without-return</text>
+    </g>
+
+    <g transform="translate(24, 226)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Synchronized Warehouse &amp; Finance</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Links RMA, stock receipt, and credit note</text>
+    </g>
+  </g>
+
+  <!-- Right: Protected Margin & Speed -->
+  <g transform="translate(800, 155)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="320" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Margin-Protected Resolution</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+
+    <g transform="translate(20, 80)">
+      <rect width="280" height="62" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">No Return Freight on Low-Value Items</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Skips reverse shipping when cost exceeds value</text>
+    </g>
+
+    <g transform="translate(20, 158)">
+      <rect width="280" height="62" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Fast Inventory Recovery</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Resellable stock returns to shelves promptly</text>
+    </g>
+
+    <g transform="translate(20, 236)">
+      <rect width="280" height="62" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Predictable Refund Timing</text>
+      <text x="12" y="44" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="10">Fewer "where is my refund" follow-up tickets</text>
+    </g>
+  </g>
+
+  <path d="M 360 315 L 400 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>
