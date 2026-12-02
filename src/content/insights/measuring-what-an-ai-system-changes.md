@@ -1,8 +1,8 @@
 ---
 slug: "measuring-what-an-ai-system-changes"
 title: "Measuring What an AI System Changes: Baselines, Outcomes and Honest Reporting"
-metaTitle: "How to Measure AI ROI in Operations"
-metaDescription: "Learn how to measure ai roi in operations with honest baselines, outcome tracking, and objective performance metrics without inflated vendor claims."
+metaTitle: "How to Measure AI ROI in Operations: A 3-Metric Audit"
+metaDescription: "See how to measure ai roi in operations using a 30-day baseline and 60-day audit—tracking cycle latency, unit cost, and rework instead of vanity stats."
 publishDate: "2026-11-08T10:00:00Z"
 targetKeyword: "how to measure ai roi in operations"
 excerpt: "Software vendors promise transformative productivity gains, but few provide an objective framework to prove it. Here is how to measure operational change honestly."

@@ -1,8 +1,8 @@
 ---
 slug: "business-process-automation-for-mid-sized-companies"
 title: "Business Process Automation for Mid-Sized Companies: What to Automate First"
-metaTitle: "Business Process Automation for Mid-Sized Companies"
-metaDescription: "A practical guide to business process automation for mid-sized companies. Learn a 4-part method to pick high-leverage workflows to automate first."
+metaTitle: "Start Business Process Automation for Mid-Sized Companies"
+metaDescription: "Most business process automation for mid-sized companies fails by starting too complex. Use this 4-part test on invoices and quotes to win fast."
 publishDate: "2026-10-13T10:00:00Z"
 targetKeyword: "business process automation for mid-sized companies"
 excerpt: "Choosing the wrong workflow to automate burns time and credibility. Here is a clear decision test to select your first high-leverage process."

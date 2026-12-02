@@ -1,8 +1,8 @@
 ---
 slug: "stop-chasing-clients-for-documents"
 title: "Stop Chasing Clients for Documents: How an Accounting Firm Gets Month-End Paperwork Without the Follow-Up Loop"
-metaTitle: "Stop Chasing Clients for Documents | Kalvron"
-metaDescription: "Chasing clients for documents stalls accounting month-end close. Learn how itemised, channel-matched requests end the manual follow-up loop."
+metaTitle: "How Firms Stop Chasing Clients for Documents at Month-End"
+metaDescription: "Blanket reminders fail. Stop chasing clients for documents by sending itemised ledger gaps on Slack or WhatsApp with 1-tap upload that auto-clears."
 publishDate: "2026-11-20T10:00:00Z"
 targetKeyword: "chasing clients for documents"
 excerpt: "Accounting and advisory firms lose days every month asking clients for the same missing records. Here is how targeted, multi-channel requests replace the reminder cycle."

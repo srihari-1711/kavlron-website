@@ -1,8 +1,8 @@
 ---
 slug: "faster-quotes-more-wins"
 title: "Faster Quotes, More Wins: How Quote Turnaround Affects Conversion"
-metaTitle: "Faster Quotes, More Wins | Quote Turnaround Time"
-metaDescription: "Shorten quote turnaround time to win more commercial business. Discover where proposal workflows stall and how to generate accurate quotes in minutes."
+metaTitle: "Cut Quote Turnaround Time Before Your Buyer Moves On"
+metaDescription: "Slow quote turnaround time lets buyers go cold between calls. Remove rate-card hunts and approval queues to turn days of quoting into minutes."
 publishDate: "2026-11-13T10:05:00Z"
 targetKeyword: "quote turnaround time"
 excerpt: "Enterprise sales conversion is fiercely sensitive to proposal speed. Here is why quote preparation slows down and how to compress turnaround times."
