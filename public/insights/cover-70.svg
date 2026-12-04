@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid70" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid70)"/>
+
+  <!-- Left: Post-Event Contact Pile -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="140" width="290" height="350" rx="12"/>
+    <text x="105" y="178" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Raw Event Contact List</text>
+    <line x1="80" y1="200" x2="370" y2="200" stroke="#222"/>
+
+    <g transform="translate(100, 220)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Booth Badge Scans</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">CSV dump with sparse company notes</text>
+    </g>
+
+    <g transform="translate(100, 292)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#eab308" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Business Cards &amp; Chat Notes</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Specific pain points scribbled on backs</text>
+    </g>
+
+    <g transform="translate(100, 364)">
+      <rect width="250" height="68" rx="6" fill="#241818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Cooling Risk Window</text>
+      <text x="12" y="42" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">Unworked spreadsheets sit idle until</text>
+      <text x="12" y="57" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">attendees forget the conversation</text>
+    </g>
+  </g>
+
+  <!-- Middle: Event Follow-Up Engine -->
+  <g transform="translate(410, 165)">
+    <rect width="350" height="300" rx="12" fill="#181824" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#a5b4fc" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Structured Event Triage</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Every contact gets a relevant first touch</text>
+    <line x1="24" y1="80" x2="326" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Clean, Enrich &amp; Deduplicate</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Matches existing CRM accounts &amp; current owners</text>
+    </g>
+
+    <g transform="translate(24, 162)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Context-Matched Segmentation</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Separates hot booth demos from general scans</text>
+    </g>
+
+    <g transform="translate(24, 226)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Grounded First Message &amp; Step</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">References booth conversation + booking path</text>
+    </g>
+  </g>
+
+  <!-- Right: Active Pipeline Outcomes -->
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Conversations Secured</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Prompt Post-Event Outreach</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Contacts hear back while topic stays fresh</text>
+    </g>
+
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Zero Leads Left Unworked</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Whole pile processed systematically</text>
+    </g>
+
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Replies Routed to Reps</text>
+      <text x="12" y="44" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="10">Sellers focus on live calls, not CSV cleanup</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#6366f1" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>

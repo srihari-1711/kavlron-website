@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid71" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid71)"/>
+
+  <!-- Left: Dispatch Record vs Carrier Bill -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="140" width="300" height="350" rx="12"/>
+    <text x="105" y="178" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Shipment vs. Carrier Bill</text>
+    <line x1="80" y1="200" x2="380" y2="200" stroke="#222"/>
+
+    <g transform="translate(100, 220)">
+      <rect width="260" height="65" rx="6" fill="#141f17" stroke="#059669"/>
+      <text x="12" y="23" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Actual Dispatch Manifest</text>
+      <text x="12" y="41" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Standard dock delivery • 420 kg</text>
+      <text x="12" y="56" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Contract Lane Rate Applied</text>
+    </g>
+
+    <g transform="translate(100, 300)">
+      <rect width="260" height="82" rx="6" fill="#261616" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Carrier Invoice Line Items</text>
+      <text x="12" y="42" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="10">• Billed weight: 580 kg (reweigh drift)</text>
+      <text x="12" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="10">• Unverified residential surcharge</text>
+      <text x="12" y="74" fill="#ef4444" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="bold">OUTSIDE CONTRACT TARIFF</text>
+    </g>
+
+    <text x="105" y="445" fill="#71717a" font-family="system-ui, -apple-system, sans-serif" font-size="11">Hidden charges slip through bulk AP runs</text>
+  </g>
+
+  <!-- Middle: Line-by-Line Audit Engine -->
+  <g transform="translate(420, 170)">
+    <rect width="340" height="290" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Automated Freight Audit</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Matches every line to actual shipment facts</text>
+    <line x1="24" y1="80" x2="316" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="292" height="48" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Weight &amp; Dimension Reconciliation</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Compares billed weight against WMS dispatch</text>
+    </g>
+
+    <g transform="translate(24, 158)">
+      <rect width="292" height="48" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Rate Card &amp; Accessorial Check</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Verifies contracted fuel, zone, and lift fees</text>
+    </g>
+
+    <g transform="translate(24, 218)">
+      <rect width="292" height="48" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Service Guarantee Verification</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Flags express bills on late deliveries</text>
+    </g>
+  </g>
+
+  <!-- Right: Disputed vs Approved -->
+  <g transform="translate(800, 160)">
+    <g fill="#1f1414" stroke="#ef4444" stroke-width="1.5">
+      <rect width="320" height="135" rx="8"/>
+      <text x="20" y="32" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Overcharges Flagged Pre-Payout</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Dispute package compiled with BOL proof</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Short-pays variance or requests carrier credit</text>
+      <text x="20" y="108" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Margin Retained Before Cash Leaves</text>
+    </g>
+
+    <g transform="translate(0, 165)" fill="#141f17" stroke="#10b981" stroke-width="1.5">
+      <rect width="320" height="145" rx="8"/>
+      <text x="20" y="32" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Clean Invoices Cleared Fast</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Verified carrier lines pass straight to AP</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">True lane costs allocated to customer orders</text>
+      <text x="20" y="102" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Accurate freight margin reporting</text>
+      <text x="20" y="126" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Every Shipment Audited Consistently</text>
+    </g>
+  </g>
+
+  <path d="M 380 315 L 420 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 265 C 778 265, 782 228, 800 228" fill="none" stroke="#ef4444" stroke-width="2"/>
+  <path d="M 760 365 C 778 365, 782 395, 800 395" fill="none" stroke="#10b981" stroke-width="2"/>
+</svg>

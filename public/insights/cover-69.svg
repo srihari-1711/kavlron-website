@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid69" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid69)"/>
+
+  <!-- Left: New Customer Terms Request -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="150" width="280" height="330" rx="12"/>
+    <text x="105" y="188" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Commercial Terms Request</text>
+    <line x1="80" y1="210" x2="360" y2="210" stroke="#222"/>
+
+    <g transform="translate(100, 230)">
+      <rect width="240" height="58" rx="6" fill="#1b1b22"/>
+      <text x="12" y="23" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">New Buyer Account</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Requests Net-60 trade credit line</text>
+    </g>
+
+    <g transform="translate(100, 304)">
+      <rect width="240" height="58" rx="6" fill="#1b1b22"/>
+      <text x="12" y="23" fill="#eab308" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Deal Pressure</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Sales wants onboarding cleared today</text>
+    </g>
+
+    <g transform="translate(100, 378)">
+      <rect width="240" height="72" rx="6" fill="#241818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Unchecked Credit Risk</text>
+      <text x="12" y="42" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">Hoping they pay turns into overdue</text>
+      <text x="12" y="57" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">collections and write-off exposure</text>
+    </g>
+  </g>
+
+  <!-- Middle: Repeatable Credit Vetting Gate -->
+  <g transform="translate(400, 165)">
+    <rect width="360" height="300" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Structured Credit Vetting</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Standardized check before terms are granted</text>
+    <line x1="24" y1="80" x2="336" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Legal Entity &amp; Registry Check</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Confirms active registration, directors, filings</text>
+    </g>
+
+    <g transform="translate(24, 162)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Bureau Score &amp; Trade History</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Checks liens, payment trends, group links</text>
+    </g>
+
+    <g transform="translate(24, 226)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Tiered Limit &amp; Deposit Rule</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Assigns cap, payment terms, or upfront split</text>
+    </g>
+  </g>
+
+  <!-- Right: Protected Revenue Decisions -->
+  <g transform="translate(800, 160)">
+    <g fill="#141f17" stroke="#10b981" stroke-width="1.5">
+      <rect width="320" height="145" rx="8"/>
+      <text x="20" y="32" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Cleared Credit Line Issued</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Verified entity granted defined limit in ERP</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Billing starts cleanly on verified payment terms</text>
+      <text x="20" y="102" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Zero manual back-and-forth delays</text>
+      <text x="20" y="126" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Revenue Protected at Intake</text>
+    </g>
+
+    <g transform="translate(0, 170)" fill="#141416" stroke="#f59e0b" stroke-width="1.5">
+      <rect width="320" height="135" rx="8"/>
+      <text x="20" y="32" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Guarded Terms for Risky Files</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Thin file or late filings flagged early</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Switches smoothly to milestone deposit terms</text>
+      <text x="20" y="108" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Deal Won Without Uncovered Exposure</text>
+    </g>
+  </g>
+
+  <path d="M 360 315 L 400 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 275 C 778 275, 782 232, 800 232" fill="none" stroke="#10b981" stroke-width="2"/>
+  <path d="M 760 355 C 778 355, 782 395, 800 395" fill="none" stroke="#f59e0b" stroke-width="2"/>
+</svg>
