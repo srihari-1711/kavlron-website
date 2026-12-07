@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid82" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid82)"/>
+
+  <!-- Left: Multi-Site Branch Network -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="140" width="280" height="350" rx="12"/>
+    <text x="105" y="178" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Distributed Sites &amp; Branches</text>
+    <line x1="80" y1="200" x2="360" y2="200" stroke="#222"/>
+
+    <g transform="translate(100, 220)">
+      <rect width="240" height="58" rx="6" fill="#141f17" stroke="#10b981"/>
+      <text x="12" y="23" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Site 01 — Flagship Hub</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Daily checks complete • Stock reconciled</text>
+    </g>
+
+    <g transform="translate(100, 292)">
+      <rect width="240" height="58" rx="6" fill="#241e14" stroke="#f59e0b"/>
+      <text x="12" y="23" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Site 07 — Regional Branch</text>
+      <text x="12" y="42" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Opening checklist skipped twice this week</text>
+    </g>
+
+    <g transform="translate(100, 364)">
+      <rect width="240" height="58" rx="6" fill="#261616" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Site 14 — Depot Annex</text>
+      <text x="12" y="42" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">Local spreadsheets drifting from SOP</text>
+    </g>
+
+    <text x="105" y="462" fill="#71717a" font-family="system-ui, -apple-system, sans-serif" font-size="11">Manual site visits miss daily drift</text>
+  </g>
+
+  <!-- Middle: Uniform Operations Watch -->
+  <g transform="translate(400, 165)">
+    <rect width="360" height="300" rx="12" fill="#181824" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#a5b4fc" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Shared Standards Engine</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">One reporting rhythm across every site</text>
+    <line x1="24" y1="80" x2="336" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Simple Site-Level Capture</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">POS, inventory &amp; quick photo checks in-channel</text>
+    </g>
+
+    <g transform="translate(24, 162)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Cross-Location Anomaly Watch</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Spots missed checks, shrinkage, or SLA slips</text>
+    </g>
+
+    <g transform="translate(24, 226)">
+      <rect width="312" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Targeted Management Escalation</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Alerts ops leads only to sites needing attention</text>
+    </g>
+  </g>
+
+  <!-- Right: Consistent Network Without Headcount Bloat -->
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Consistent Network Standards</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Comparable Site Metrics</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Every branch measured by identical rules</text>
+    </g>
+
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Focused Site Visits</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Managers coach struggling teams, not binders</text>
+    </g>
+
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Scalable Branch Expansion</text>
+      <text x="12" y="44" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="10">New sites inherit working checks on day one</text>
+    </g>
+  </g>
+
+  <path d="M 360 315 L 400 315" stroke="#6366f1" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>
