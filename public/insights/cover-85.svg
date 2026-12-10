@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid85" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid85)"/>
+
+  <!-- Left: The Broken Handoff Gap -->
+  <g fill="#141416" stroke="#ef4444" stroke-width="1.2">
+    <rect x="80" y="145" width="290" height="340" rx="12"/>
+    <text x="105" y="183" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">The Marketing–Sales Gap</text>
+    <line x1="80" y1="205" x2="370" y2="205" stroke="#332222"/>
+
+    <g transform="translate(100, 225)">
+      <rect width="250" height="62" rx="6" fill="#221818"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Stuck Between Tools</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Marketing marks MQL; CRM waits unowned</text>
+    </g>
+
+    <g transform="translate(100, 302)">
+      <rect width="250" height="62" rx="6" fill="#221818"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Missing Buying Context</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Rep sees name only, not form or page trail</text>
+    </g>
+
+    <g transform="translate(100, 379)">
+      <rect width="250" height="62" rx="6" fill="#221818"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Days Without Follow-Up</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Both teams assume the other already replied</text>
+    </g>
+  </g>
+
+  <!-- Middle: Explicit Handoff Bridge -->
+  <g transform="translate(410, 165)">
+    <rect width="350" height="300" rx="12" fill="#181824" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#a5b4fc" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Closed-Loop Lead Handoff</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Assigned ownership with SLA at the moment of capture</text>
+    <line x1="24" y1="80" x2="326" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Agreed Ready Criteria &amp; Context</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Bundles campaign source, topic &amp; account match</text>
+    </g>
+
+    <g transform="translate(24, 162)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Immediate Named Sales Owner</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Locks accountability onto an available rep</text>
+    </g>
+
+    <g transform="translate(24, 226)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Pickup Clock &amp; Marketing Feedback</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Reassigns stale leads; logs real outcomes back</text>
+    </g>
+  </g>
+
+  <!-- Right: Pipeline Protected -->
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Zero Leads Left Behind</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Prompt Sales Engagement</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Buyers hear back with full context intact</text>
+    </g>
+
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Visible Accountability</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Every qualified lead shows owner &amp; first touch</text>
+    </g>
+
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Higher Spend Return</text>
+      <text x="12" y="44" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="10">Campaigns judged on pipeline, not dropped CSVs</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#6366f1" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>
