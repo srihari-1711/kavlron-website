@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid90" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid90)"/>
+
+  <!-- Left: Repetitive Employee Requests -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="140" width="290" height="350" rx="12"/>
+    <text x="105" y="178" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Employee Benefits &amp; Leave</text>
+    <line x1="80" y1="200" x2="370" y2="200" stroke="#222"/>
+
+    <g transform="translate(100, 220)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22"/>
+      <text x="12" y="23" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Leave Balance &amp; Carryover</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">"How many days carry into Q1?"</text>
+    </g>
+
+    <g transform="translate(100, 292)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22"/>
+      <text x="12" y="23" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Policy &amp; Plan Coverage</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">"How do I add a dependent to medical?"</text>
+    </g>
+
+    <g transform="translate(100, 364)">
+      <rect width="250" height="68" rx="6" fill="#241818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">HR Queue Bottleneck</text>
+      <text x="12" y="42" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">Simple balance lookups sit behind</text>
+      <text x="12" y="57" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">complex employee relations tickets</text>
+    </g>
+  </g>
+
+  <!-- Middle: Policy Boundary & Self-Service Bridge -->
+  <g transform="translate(410, 165)">
+    <rect width="350" height="300" rx="12" fill="#181824" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#a5b4fc" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Rule-Based HR Triage</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Separates factual lookups from human discretion</text>
+    <line x1="24" y1="80" x2="326" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Eligibility &amp; Balance Lookup</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Reads live HRIS balances &amp; local entity policy</text>
+    </g>
+
+    <g transform="translate(24, 162)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Standard Request Execution</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Checks team overlap, logs leave, updates payroll</text>
+    </g>
+
+    <g transform="translate(24, 226)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Sensitive Case Routing</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Sends medical or unpaid leave straight to HR</text>
+    </g>
+  </g>
+
+  <!-- Right: Instant Answers + Human Care -->
+  <g transform="translate(800, 160)">
+    <g fill="#141f17" stroke="#10b981" stroke-width="1.5">
+      <rect width="320" height="145" rx="8"/>
+      <text x="20" y="32" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Routine Requests Resolved Fast</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Answers delivered in Slack, Teams, or email</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Standard leave &amp; dependent forms synced cleanly</text>
+      <text x="20" y="102" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Zero payroll surprises at month-end</text>
+      <text x="20" y="126" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">No Queue for Simple Questions</text>
+    </g>
+
+    <g transform="translate(0, 170)" fill="#141416" stroke="#f59e0b" stroke-width="1.5">
+      <rect width="320" height="135" rx="8"/>
+      <text x="20" y="32" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">HR Judgment Protected</text>
+      <text x="20" y="58" fill="#d4d4d8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Medical, parental &amp; discretionary leave exceptions</text>
+      <text x="20" y="80" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Handled privately by people with full empathy</text>
+      <text x="20" y="108" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">HR Reclaims Time for People Work</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#6366f1" stroke-width="2"/>
+  <path d="M 760 275 C 778 275, 782 232, 800 232" fill="none" stroke="#10b981" stroke-width="2"/>
+  <path d="M 760 355 C 778 355, 782 395, 800 395" fill="none" stroke="#f59e0b" stroke-width="2"/>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid89" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid89)"/>
+
+  <!-- Left: Growing Book of Policies -->
+  <g fill="#141416" stroke="#25252c" stroke-width="1.5">
+    <rect x="80" y="140" width="290" height="350" rx="12"/>
+    <text x="105" y="178" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Growing Policy Portfolio</text>
+    <line x1="80" y1="200" x2="370" y2="200" stroke="#222"/>
+
+    <g transform="translate(100, 220)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22"/>
+      <text x="12" y="23" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Policy Expiry Windows</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Updated asset &amp; turnover schedules due</text>
+    </g>
+
+    <g transform="translate(100, 292)">
+      <rect width="250" height="58" rx="6" fill="#1c1c22"/>
+      <text x="12" y="23" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Client Document Chasing</text>
+      <text x="12" y="42" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Proposals &amp; certificates arrive piecemeal</text>
+    </g>
+
+    <g transform="translate(100, 364)">
+      <rect width="250" height="68" rx="6" fill="#241818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Memory Limit Reached</text>
+      <text x="12" y="42" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">Rushed late renewals &amp; stalled claims</text>
+      <text x="12" y="57" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10">force more admin hiring every year</text>
+    </g>
+  </g>
+
+  <!-- Middle: Date-Driven Brokerage Rhythm -->
+  <g transform="translate(410, 165)">
+    <rect width="350" height="300" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Date-Driven Follow-Through</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Schedules, documents, and claims on one clock</text>
+    <line x1="24" y1="80" x2="326" y2="80" stroke="#252945"/>
+
+    <g transform="translate(24, 98)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Advance Renewal Horizon</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Triggers client disclosure requests 60–90d out</text>
+    </g>
+
+    <g transform="translate(24, 162)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Itemised Missing-File Follow-Up</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Tracks received declarations; chases only gaps</text>
+    </g>
+
+    <g transform="translate(24, 226)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Active Claims Status Watch</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Monitors carrier replies &amp; updates clients cleanly</text>
+    </g>
+  </g>
+
+  <!-- Right: Broker Capacity Unlocked -->
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Protected Book of Business</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">On-Time Market Terms</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Brokers quote early instead of scrambling late</text>
+    </g>
+
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Visible Claims Progress</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">No claim sits unanswered between carriers</text>
+    </g>
+
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Larger Book Without Admin Bloat</text>
+      <text x="12" y="44" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="10">Senior brokers advise clients, not spreadsheets</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>
