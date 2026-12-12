@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid93" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid93)"/>
+
+  <g fill="#141416" stroke="#ef4444" stroke-width="1.2">
+    <rect x="80" y="140" width="290" height="350" rx="12"/>
+    <text x="105" y="178" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Unexamined Overtime Drivers</text>
+    <line x1="80" y1="200" x2="370" y2="200" stroke="#26262e"/>
+    <g transform="translate(100, 220)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Month-End Crunch Spikes</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Temporary hours bought without root audit</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Overtime repeats monthly</text>
+    </g>
+    <g transform="translate(100, 296)">
+      <rect width="250" height="64" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Approval &amp; Intake Delays</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Work arrives late; teams stay late to catch up</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Wait creates evening rush</text>
+    </g>
+    <g transform="translate(100, 372)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Manual Re-Entry Overflow</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Staff copy files across tools after hours</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Temp labor repeats errors</text>
+    </g>
+  </g>
+
+  <g transform="translate(410, 165)">
+    <rect width="350" height="300" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Workload Root-Cause Audit</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Separating genuine peaks from preventable drag</text>
+    <line x1="24" y1="80" x2="326" y2="80" stroke="#252945"/>
+    <g transform="translate(24, 98)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Time-Log &amp; Task Attribution</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Maps overtime hours to exact workflow steps</text>
+    </g>
+    <g transform="translate(24, 162)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Smooth Upstream Bottlenecks</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Clears approvals &amp; doc intake earlier in cycle</text>
+    </g>
+    <g transform="translate(24, 226)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Automate Repetitive Spikes</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Absorbs surge volume without extra shifts</text>
+    </g>
+  </g>
+
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Sustainable Operating Hours</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Lower Overtime Spend</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Eliminates recurring preventable extra hours</text>
+    </g>
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Less Agency Dependence</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Core team absorbs seasonal swings calmly</text>
+    </g>
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Higher Accuracy Under Load</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Fewer tired late-evening mistakes</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>

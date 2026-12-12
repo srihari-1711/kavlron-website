@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  
+  <pattern id="grid96" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid96)"/>
+
+  <g fill="#141416" stroke="#ef4444" stroke-width="1.2">
+    <rect x="80" y="140" width="290" height="350" rx="12"/>
+    <text x="105" y="178" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Unconfirmed Completed Work</text>
+    <line x1="80" y1="200" x2="370" y2="200" stroke="#26262e"/>
+    <g transform="translate(100, 220)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Unsigned Delivery Dockets</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Paper slips stay inside truck cabs for days</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Billing pauses on proof</text>
+    </g>
+    <g transform="translate(100, 296)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Unclosed Service Milestones</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Technician finished job; ERP stays open</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Cash sits unbilled</text>
+    </g>
+    <g transform="translate(100, 372)">
+      <rect width="250" height="64" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Disputed Invoice Timing</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Client claims non-receipt weeks later</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Delayed collections</text>
+    </g>
+  </g>
+
+  <g transform="translate(410, 165)">
+    <rect width="350" height="300" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Completion-to-Billing Bridge</text>
+    <text x="24" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Captures proof on site and clears billing immediately</text>
+    <line x1="24" y1="80" x2="326" y2="80" stroke="#252945"/>
+    <g transform="translate(24, 98)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1. Mobile Sign-Off &amp; Photo Capture</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Records timestamped delivery or milestone proof</text>
+    </g>
+    <g transform="translate(24, 162)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2. Order-to-POD Auto-Match</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Checks quantities &amp; notes against original order</text>
+    </g>
+    <g transform="translate(24, 226)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">3. Prompt Invoice Trigger</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Attaches signed POD directly to customer bill</text>
+    </g>
+  </g>
+
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Unblocked Earned Revenue</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Faster Invoice Issuance</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Work bills the day completion confirms</text>
+    </g>
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Zero Missing-POD Disputes</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Proof travels attached to every bill</text>
+    </g>
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Live Delivery Visibility</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Finance &amp; ops track closed jobs immediately</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>
