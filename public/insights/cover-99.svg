@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <pattern id="grid99" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid99)"/>
+
+  <g fill="#141416" stroke="#ef4444" stroke-width="1.2">
+    <rect x="80" y="140" width="290" height="350" rx="12"/>
+    <text x="105" y="178" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Unchecked Sales Deck</text>
+    <line x1="80" y1="200" x2="370" y2="200" stroke="#26262e"/>
+    <g transform="translate(100, 220)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Vague Data &amp; Training Terms</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Summaries and logs not covered</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Verbal assurance only</text>
+    </g>
+    <g transform="translate(100, 296)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Unclear Post-Launch Owner</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Builder hands over and disappears</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">No named daily responder</text>
+    </g>
+    <g transform="translate(100, 372)">
+      <rect width="250" height="64" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">No Tested Exit Route</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Locked data and missing setup export</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Expensive late reversal</text>
+    </g>
+  </g>
+
+  <g transform="translate(410, 140)">
+    <rect width="350" height="350" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Eight Pre-Signing Checks</text>
+    <text x="24" y="60" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">All vendor answers recorded in one written file</text>
+    <line x1="24" y1="76" x2="326" y2="76" stroke="#252945"/>
+    <g transform="translate(24, 92)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1–3. Data, Training &amp; Sub-Processors</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Contractual retention, opt-out &amp; notice rights</text>
+    </g>
+    <g transform="translate(24, 154)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">4–6. Operations, Access &amp; Logs</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Named operator, scoped login &amp; audit trail</text>
+    </g>
+    <g transform="translate(24, 216)">
+      <rect width="302" height="52" rx="6" fill="#1b1f33"/>
+      <text x="12" y="21" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">7–8. Exit Terms &amp; Live Sample</text>
+      <text x="12" y="39" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Export rights, ownership &amp; test on real files</text>
+    </g>
+    <g transform="translate(24, 280)">
+      <rect width="302" height="46" rx="6" fill="#141826" stroke="#3b82f6" stroke-width="0.8"/>
+      <text x="12" y="27" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="10">Side-by-side written record across vendors</text>
+    </g>
+  </g>
+
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Informed Commitment</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Clear Boundaries in Writing</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Data and sub-processors verified early</text>
+    </g>
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Accountable Daily Support</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Named team fixes breaks when portals shift</text>
+    </g>
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Clean Exit Flexibility</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Exportable records without lock-in surprises</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>
