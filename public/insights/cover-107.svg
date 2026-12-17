@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <pattern id="grid107" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid107)"/>
+
+  <g fill="#141416" stroke="#ef4444" stroke-width="1.2">
+    <rect x="80" y="150" width="290" height="330" rx="12"/>
+    <text x="105" y="188" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Broken Handover</text>
+    <line x1="80" y1="210" x2="370" y2="210" stroke="#26262e"/>
+    <g transform="translate(100, 232)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Written Late From Memory</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Scope shifts &amp; client agreements lost</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Support spends weeks rebuilding context</text>
+    </g>
+    <g transform="translate(100, 310)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Hidden Open Risks</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Unresolved issues have no clear owner</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Access paths scattered across drives</text>
+    </g>
+    <g transform="translate(100, 388)">
+      <rect width="250" height="64" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Missing Business Context</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Technical notes without commitments</text>
+    </g>
+  </g>
+
+  <g transform="translate(410, 145)">
+    <rect width="350" height="340" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Nine Handover Essentials</text>
+    <text x="24" y="60" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Built from day one and signed off live by support</text>
+    <line x1="24" y1="76" x2="326" y2="76" stroke="#252945"/>
+    <g transform="translate(24, 92)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">1–3. Scope, Open Risks &amp; Access</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Agreed changes, owners &amp; credential locations</text>
+    </g>
+    <g transform="translate(24, 152)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">4–6. Contacts, Setup &amp; Tasks</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Decision makers, dependencies &amp; runbook</text>
+    </g>
+    <g transform="translate(24, 212)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">7–9. SLAs, Locations &amp; Next Work</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Promised dates, file paths &amp; parked items</text>
+    </g>
+    <g transform="translate(24, 272)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Walkthrough &amp; Support Sign-Off</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Delivery stays reachable for grace window</text>
+    </g>
+  </g>
+
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Smooth Transition</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Support Runs Day One</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Team confirms ability to operate work</text>
+    </g>
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Zero Repeat Questions</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">New answers captured in living record</text>
+    </g>
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Delivery Freed Cleanly</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Next project starts without drag</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <pattern id="grid108" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid108)"/>
+
+  <g fill="#141416" stroke="#ef4444" stroke-width="1.2">
+    <rect x="80" y="150" width="290" height="330" rx="12"/>
+    <text x="105" y="188" fill="#f87171" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Inflated Pipeline</text>
+    <line x1="80" y1="210" x2="370" y2="210" stroke="#26262e"/>
+    <g transform="translate(100, 232)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Stalled Deals Stay Open</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Close dates slide month after month</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Dead opportunities mask true health</text>
+    </g>
+    <g transform="translate(100, 310)">
+      <rect width="250" height="64" rx="6" fill="#221818" stroke="#ef4444"/>
+      <text x="12" y="23" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Unverified Stage Jumps</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Deals advance without buyer evidence</text>
+      <text x="12" y="55" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="9">Values guessed and never reviewed</text>
+    </g>
+    <g transform="translate(100, 388)">
+      <rect width="250" height="64" rx="6" fill="#1c1c22" stroke="#3f3f46"/>
+      <text x="12" y="23" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Duplicates &amp; Wasted Time</text>
+      <text x="12" y="41" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Reps chase accounts going nowhere</text>
+    </g>
+  </g>
+
+  <g transform="translate(410, 145)">
+    <rect width="350" height="340" rx="12" fill="#181824" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Honest Hygiene Rules</text>
+    <text x="24" y="60" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Automated checks with minimal manual CRM entry</text>
+    <line x1="24" y1="76" x2="326" y2="76" stroke="#252945"/>
+    <g transform="translate(24, 92)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Evidence-Based Stage Gates</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Buyer meeting, decision maker &amp; dated step</text>
+    </g>
+    <g transform="translate(24, 152)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Daily Date &amp; Activity Flags</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Past-due close, repeated pushes &amp; silence</text>
+    </g>
+    <g transform="translate(24, 212)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Weekly Clean-Up &amp; Age Report</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Advance with reason or close lost cleanly</text>
+    </g>
+    <g transform="translate(24, 272)">
+      <rect width="302" height="50" rx="6" fill="#1b1f33"/>
+      <text x="12" y="20" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Auto-Logged Emails &amp; Meetings</text>
+      <text x="12" y="37" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10">Few required fields so reps keep it current</text>
+    </g>
+  </g>
+
+  <g transform="translate(800, 160)" fill="#141416" stroke="#10b981" stroke-width="1.5">
+    <rect width="320" height="310" rx="12"/>
+    <text x="24" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Trustworthy Forecast</text>
+    <line x1="0" y1="58" x2="320" y2="58" stroke="#222"/>
+    <g transform="translate(20, 80)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Real Pipeline Visibility</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Numbers reflect live buyer commitment</text>
+    </g>
+    <g transform="translate(20, 155)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Focused Selling Time</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Reps prioritize deals that actually move</text>
+    </g>
+    <g transform="translate(20, 230)">
+      <rect width="280" height="60" rx="6" fill="#16221c"/>
+      <text x="12" y="24" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Clear Loss Patterns</text>
+      <text x="12" y="44" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="10">Recorded reasons show what to fix next</text>
+    </g>
+  </g>
+
+  <path d="M 370 315 L 410 315" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M 760 315 L 800 315" stroke="#10b981" stroke-width="2"/>
+</svg>
